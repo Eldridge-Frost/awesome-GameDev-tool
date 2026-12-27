@@ -492,6 +492,7 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 - **[PixelFx Studio](https://pixelfx.io)** – Browser studio for 245 MIT pixel art VFX sprite sheets, 274 CC0 retro SFX and 108 WebGL2 shaders. `FREE` `WEB`
 - **[PopcornFX](https://www.popcornfx.com)** – High-performance particle middleware used in AAA productions. `FREEMIUM`
 - **[SpriteMancer](https://spritemancer.com)** – Particle, fluid and smear effects for 2D sprites, with a node graph and sprite-sheet export. `PAID`
+- **[Tavlei FX](https://github.com/tavlei/tavlei-fx)** – 3D spell and combat effects for three.js games, with a browser playground and runnable examples. `OSS` `WEB`
 - **[TimelineFX](https://www.rigzsoft.co.uk)** – Particle editor with an extensive library and engine exporters. `PAID`
 - **[TouchDesigner](https://derivative.ca)** – Node-based real-time visual programming for interactive installations. `FREEMIUM`
 - **[Unity VFX Graph](https://unity.com/visual-effect-graph)** – Node-based GPU particle system for Unity. `FREE`
