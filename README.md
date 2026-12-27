@@ -688,6 +688,7 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 - **[Godot Asset Library](https://godotengine.org/asset-library/asset)** – Official repository of Godot add-ons, templates and tools. `FREE` `WEB`
 - **[itch.io Game Assets](https://itch.io/game-assets)** – Huge marketplace with a strong free and "pay what you want" section. `FREEMIUM` `WEB`
 - **[Kenney](https://kenney.nl)** – Thousands of free, cohesive 2D/3D game assets and audio packs. `FREE` `WEB`
+- **[Lantern & Rocket](https://samautogear-commits.github.io/game-assets/)** – $1 packs of low poly models, effects, skies, surfaces and sounds, with free samples of each. `FREEMIUM` `AI`
 - **[OpenGameArt](https://opengameart.org)** – The biggest community archive of freely licensed game art and audio. `FREE` `WEB`
 - **[Synty Store](https://syntystore.com)** – Cohesive low-poly art packs, widely used in indie 3D games. `PAID`
 - **[Unity Asset Store](https://assetstore.unity.com)** – Vast marketplace of assets, tools and extensions for Unity. `FREEMIUM` `WEB`
