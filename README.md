@@ -395,6 +395,7 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 - **[ArmorLab](https://armorlab.org)** – Open-source AI texture generator and material converter. `OSS` `FREE`
 - **[ArmorPaint](https://armorpaint.org)** – Open-source, GPU-accelerated PBR texture painter. `OSS` `FREE`
 - **[AwesomeBump](https://github.com/kmkolasinski/AwesomeBump)** – Free normal/specular/AO map generator from a single image. `OSS` `FREE`
+- **[BevelSheet Lite](https://github.com/buiphucminhtam/bevelsheet-lite)** – Browser tool that turns 2D PNG sprites into normal maps, with live light preview and OpenGL/DirectX Y export. `OSS` `FREE` `WEB`
 - **[Filter Forge](https://www.filterforge.com)** – Node-based texture and filter generator with a huge library. `PAID`
 - **[Knald](https://knaldtech.com)** – GPU-accelerated map baker with excellent quality. `PAID`
 - **[Laigter](https://azagaya.itch.io/laigter)** – Free normal-map generator built for 2D sprites. `OSS` `FREE`
