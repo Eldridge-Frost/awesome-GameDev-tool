@@ -157,6 +157,7 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 - **[OpenFMV](https://github.com/Sheldon23357/OpenFMV)** – Visual editor for branching interactive films with Windows and HTML5 game export. `OSS`
 - **[Quest](https://textadventures.co.uk/quest)** – Free text-adventure creator with a visual editor and web player. `FREEMIUM` `WEB`
 - **[Ren'Py](https://www.renpy.org)** – The most popular visual-novel engine, with Python scripting under the hood. `OSS` `FREE`
+- **[SillyTavern Online](https://sillytavern.us)** – Browser-hosted AI character roleplay and interactive storytelling platform with worldbooks, multi-opener scenes and Chat Bubbles mode. `FREEMIUM` `WEB`
 - **[Twine](https://twinery.org)** – Open-source tool for branching, hypertext-driven stories; runs in your browser. `OSS` `FREE` `WEB`
 - **[Velorimi](https://velorimi.com)** – Browser-based multi-character AI roleplay and interactive anime story theater with comic strip panels, editable memory, and one-click card import. `FREEMIUM` `WEB`
 - **[Yarn Spinner](https://yarnspinner.dev)** – Dialogue system for Unity (and C#) with a friendly writer-facing syntax. `OSS` `FREE`
@@ -243,6 +244,7 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 - **[MotifSmith](https://motifsmith.com/pixel-art-dithering-tool)** – Browser-local pixel art editor, Bayer/Atkinson ditherer and lossless integer/Scale2x sprite upscaler. `FREE` `WEB`
 - **[Piskel](https://www.piskelapp.com)** – Dead-simple browser pixel editor and sprite animator. `OSS` `FREE` `WEB`
 - **[Pixel Composer](https://github.com/Ttanasart-pt/Pixel-Composer)** – Node-based procedural tool for generating and animating pixel art. `OSS` `FREE`
+- **[Pixel Sprig](https://copysprig.com/pixel-divider/)** – Draw a 7×7 stamp and export a transparent PNG or a working MakeCode Arcade brush. `OSS` `WEB`
 - **[PixelArtHive](https://pixelarthive.com/)** – Convert images to pixel art on a controlled grid and scale sprites without blur; processing stays in the browser. `FREE` `WEB`
 - **[Pixelorama](https://github.com/Orama-Interactive/Pixelorama)** – Free, cross-platform pixel editor with animation and infinite canvas. `OSS` `FREE`
 - **[PixelOver](https://pixelover.io)** – Turn 3D renders, videos and high-res art into animated pixel art. `PAID`
@@ -309,8 +311,10 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 - **[LightCanvas PNG Sprite Sheet Maker](https://lightcanvasai.com/en/how-to-make-game-icons/#sprite-sheet)** – Trim PNGs, balance icon sizes on a grid and export the atlas with JSON coordinates in the browser. `FREE` `WEB`
 - **[ShoeBox](https://renderhjs.net/shoebox/)** – Adobe AIR utility for extracting, packing and slicing sprites. `FREE`
 - **[SpriteAI Sprite Sheet Maker](https://spriteai.io/sprite-sheet-maker)** – Local browser PNG frame packer with numeric sorting, visible-bottom alignment and atlas JSON export. `FREE` `WEB`
+- **[Sprite Sheet Cutter](https://spritesheetcutter.com/)** – Local browser sprite sheet slicer, irregular AI auto-splitter, fake checkerboard remover, and foot-baseline aligner with Godot, Unity, Phaser, and GIF/WebP export. `FREEMIUM` `WEB`
 - **[SpriteIlluminator](https://www.codeandweb.com/spriteilluminator)** – Generate normal maps for 2D sprites to light them dynamically. `PAID`
 - **[SpriteJuice Lab](https://merx-studio.itch.io/spritejuice-lab)** – Combines procedural 2D sprite juice animations with automatic Normal, Specular and AO map generation and live relighting; free browser demo with a one-time paid offline Pro edition. `FREEMIUM` `WEB`
+- **[SpriteSheet.dev](https://spritesheet.dev)** – Browser sprite sheet packer, cutter and GIF converter with JSON and Sparrow XML export, plus a paid AI generator. `FREEMIUM` `WEB` `AI`
 - **[spritesmith](https://github.com/twolfson/spritesmith)** – Node.js sprite-sheet generator for build pipelines. `OSS` `FREE`
 - **[TexturePacker](https://www.codeandweb.com/texturepacker)** – The reference sprite-atlas tool with exporters for every engine. `PAID`
 - **[VfxSmith Sprite Sheet Tools](https://vfxsmith.com/tools/)** – Six client-side browser utilities for slicing sprite sheets, converting GIFs, testing loop seams, nearest-neighbor resizing and generating emission masks. `FREE` `WEB`
@@ -339,6 +343,7 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 - **[ezgif](https://ezgif.com)** – Browser toolkit for GIF, APNG and WebP conversion and trimming. `FREE` `WEB`
 - **[gifsicle](https://www.lcdf.org/gifsicle/)** – Command-line GIF optimiser and manipulator. `OSS` `FREE`
 - **[GraphicsMagick](http://www.graphicsmagick.org)** – Lighter, faster ImageMagick fork favoured for batch jobs. `OSS` `FREE`
+- **[Image Format Converter](https://image-format-converter.com)** – Convert a PNG, JPEG or static WebP to either of the other two in the browser, keeping transparency in PNG and WebP. `FREE` `WEB`
 - **[ImageMagick](https://imagemagick.org)** – The Swiss army knife for batch conversion, resizing and compositing. `OSS` `FREE`
 - **[ImageOptim](https://imageoptim.com)** – One-drop Mac app that runs several lossless optimisers for you. `OSS` `FREE`
 - **[KTX-Software](https://github.com/KhronosGroup/KTX-Software)** – Khronos tools and library for KTX2 texture containers. `OSS` `FREE`
@@ -506,6 +511,7 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 ### 6.1 2D Tilemap and Level Editors
 
 - **[Border Kit for Tiled](https://frenkitchio.itch.io/border-kit-for-tiled)** – Python CLI to extrude PNG tilesets and update external TSX files while preserving tile IDs and metadata. `PAID`
+- **[Cozy Iso Kit tools](https://cansll.github.io/cozy-iso-kit/tools/)** – Grid converter, sprite anchor finder and draw order checker for 2:1 isometric games. `OSS` `FREE` `WEB`
 - **[Dungeon Scrawl](https://www.dungeonscrawl.com)** – Fast browser tool for drawing dungeon maps and exporting images. `FREE` `WEB`
 - **[LDtk](https://ldtk.io)** – Modern, friendly level editor with auto-layers, entities and a JSON format. `OSS` `FREE`
 - **[OGMO Editor 3](https://ogmo-editor-3.github.io)** – Lightweight, highly customisable level editor with custom entity exports. `OSS` `FREE`
@@ -540,6 +546,7 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 - **[Dungeondraft](https://dungeondraft.net)** – Battle-map creation for tabletop games with auto-walls and lighting. `PAID`
 - **[Flowscape](https://www.flowscape.se)** – Quickly block out and render stylised 3D landscapes. `PAID`
 - **[Inkarnate](https://inkarnate.com)** – Browser fantasy map builder with a large asset library. `FREEMIUM` `WEB`
+- **[Make a Crest](https://makeacrest.com/fantasy-coat-of-arms-maker)** – Design faction shields for personal, non-commercial tabletop maps. `WEB`
 - **[VTTSmith](https://vttsmith.com/)** – Browser virtual tabletop token maker with 85 transparent borders, animated WebM status auras, Foundry ZIP packs, and 300 DPI printable standees. `FREEMIUM` `WEB`
 - **[Watabou's Procgen Mansion](https://watabou.itch.io/procgen-mansion)** – Generate detailed mansion floor plans for RPGs. `FREE` `WEB`
 - **[Wonderdraft](https://www.wonderdraft.net)** – Beautiful fantasy map making with brushes and coast generation. `PAID`
@@ -657,6 +664,7 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 - **[FFmpeg](https://ffmpeg.org)** – Convert, trim and encode any audio or video format from the CLI. `OSS` `FREE`
 - **[MiConvert WEM Converter](https://miconvert.com/en/wem-to-mp3)** – Converts Wwise .wem game audio to MP3, WAV, OGG or FLAC online with vgmstream. `FREEMIUM` `WEB`
 - **[Ocenaudio](https://www.ocenaudio.com)** – Fast, friendly audio editor with real-time effect previews. `FREE`
+- **[SemitoneDock](https://semitonedock.com)** – Shift a 16-bit 44.1 kHz WAV by whole semitones without changing its length, for quick sound-effect variations. `FREE` `WEB`
 - **[Sonic Visualiser](https://github.com/sonic-visualiser/sonic-visualiser)** – Visualise and analyse audio for timing and frequency issues. `OSS` `FREE`
 - **[SoX](https://sox.sourceforge.net)** – Command-line audio Swiss army knife for batch conversion and effects. `OSS` `FREE`
 - **[Spek](https://www.spek.cc)** – Quick spectrogram viewer to check your audio quality. `OSS` `FREE`
@@ -680,6 +688,7 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 - **[Godot Asset Library](https://godotengine.org/asset-library/asset)** – Official repository of Godot add-ons, templates and tools. `FREE` `WEB`
 - **[itch.io Game Assets](https://itch.io/game-assets)** – Huge marketplace with a strong free and "pay what you want" section. `FREEMIUM` `WEB`
 - **[Kenney](https://kenney.nl)** – Thousands of free, cohesive 2D/3D game assets and audio packs. `FREE` `WEB`
+- **[Lantern & Rocket](https://samautogear-commits.github.io/game-assets/)** – $1 packs of low poly models, effects, skies, surfaces and sounds, with free samples of each. `FREEMIUM` `AI`
 - **[OpenGameArt](https://opengameart.org)** – The biggest community archive of freely licensed game art and audio. `FREE` `WEB`
 - **[Synty Store](https://syntystore.com)** – Cohesive low-poly art packs, widely used in indie 3D games. `PAID`
 - **[Unity Asset Store](https://assetstore.unity.com)** – Vast marketplace of assets, tools and extensions for Unity. `FREEMIUM` `WEB`
@@ -993,6 +1002,7 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 - **[EbSynth](https://ebsynth.com)** – Transfer a painted frame across a video for stylised animation. `FREEMIUM` `AI`
 - **[Luma Dream Machine](https://lumalabs.ai/dream-machine)** – Text/image-to-video with strong motion quality. `FREEMIUM` `AI` `WEB`
 - **[Magic Hour](https://magichour.ai)** – Browser-based AI video, image, and animation platform with text-to-video, image-to-video, and lip sync. `FREEMIUM` `AI` `WEB`
+- **[MartLLM](https://martllm.com)** – One API key for AI video, image, music, speech and 3D model generation from code, across many models. `PAID` `AI`
 - **[Pika](https://pika.art)** – Short AI video generation with playful effects. `FREEMIUM` `AI` `WEB`
 - **[Runway](https://runwayml.com)** – Video generation and editing tools for concept and previs. `FREEMIUM` `AI` `WEB`
 - **[SpokesX](https://www.spokesx.com)** – Browser workspace for AI spokesperson and prompt-based trailer or promo videos with brand spaces. `PAID` `AI` `WEB`
@@ -1162,6 +1172,7 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 - **[Indiely](https://getindiely.com/)** – Steam page analyzer, capsule artwork tools, and launch checklist for indie developers. `FREE` `WEB`
 - **[Keymailer](https://www.keymailer.co)** – Distribute keys to verified content creators. `FREEMIUM` `WEB`
 - **[Level Ad Studio](https://level-ad-studio.anasm87.chatgpt.site)** – Builds playable HTML ads from tile-puzzle boards for Unity Ads and AppLovin. `PAID` `WEB`
+- **[MetaBuff](https://metabuff.dev)** – Shows which weeks of your own Steamworks wishlist or sales CSV stand out from your game's usual week. `FREE` `WEB`
 - **[Ora Playables](https://lyp1314.github.io/playable-ads-portfolio/)** – Three HTML5 playable ad templates (~25 KB). Pay USDT on BNB Chain and get a file with your store link already wired in. `PAID` `WEB`
 - **[presskit()](https://dopresskit.com)** – Free, proven structure for a press kit that journalists actually use. `FREE` `WEB`
 - **[Steam Korea Launch Price Check](https://agents.reseorch-ai.com/steam-korea-price)** – Compare Korean won list prices and see which stay below a target after a launch discount. `FREE` `WEB`
