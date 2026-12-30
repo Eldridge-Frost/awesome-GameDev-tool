@@ -602,6 +602,7 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 
 - **[as3sfxr](https://www.superflashbros.net/as3sfxr/)** – Flash-era sfxr port, still handy for quick blips. `FREE` `WEB`
 - **[Bfxr](https://www.bfxr.net)** – Enhanced sfxr with more parameters, presets and exports. `FREE` `WEB`
+- **[Blipforge](https://github.com/Eldridge-Frost/EldridgeFrost-shop)** – Forge game SFX from pure DSP math, no samples; free demo, $29 Pro with batch variants and WAV/ZIP export. `FREEMIUM` `WEB`
 - **[ChipTone](https://sfbgames.itch.io/chiptone)** – Friendly procedural SFX generator with a large preset library. `FREE` `WEB`
 - **[jfxr](https://jfxr.frozenfractal.com)** – JavaScript sfxr fork with a clean UI and reproducible seeds. `OSS` `FREE` `WEB`
 - **[jsfxr](https://sfxr.me)** – The classic sfxr in your browser; perfect for instant retro SFX. `OSS` `FREE` `WEB`
